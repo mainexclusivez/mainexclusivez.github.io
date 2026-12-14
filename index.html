@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Main Exclusivez — Videography</title>
+  <meta name="description" content="Main Exclusivez — Professional videography in Central Florida. Weddings, events, commercials, and more." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- SPLASH -->
+  <div id="splash">
+    <video id="hero-video" src="hero.mp4" poster="hero.jpg" autoplay muted loop playsinline></video>
+    <div class="splash-overlay"></div>
+    <div class="splash-bar splash-bar-top"></div>
+    <div class="splash-bar splash-bar-bottom"></div>
+    <div class="splash-content">
+      <p class="splash-sub">Central Florida · Videography</p>
+      <h1 class="splash-title" id="splashTitle"></h1>
+      <div class="splash-line"></div>
+      <button id="enter-btn"><span class="enter-circle"></span>ENTER</button>
+    </div>
+  </div>
+
+  <!-- MUTE TOGGLE -->
+  <button id="mute-btn" title="Toggle sound">🔊</button>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="logo">MAIN EXCLUSIVEZ</a>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="btn-nav">Book Now</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+    </div>
+    <ul class="mobile-menu" id="mobileMenu">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Book Now</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <video class="hero-bg-video" src="hero.mp4" poster="hero.jpg" autoplay muted loop playsinline></video>
+      <div class="hero-bg-overlay"></div>
+    </div>
+    <div class="hero-content hero-animate">
+      <p class="hero-sub anim-item">Music Videos · Reels · Central Florida</p>
+      <h1 class="anim-item">Main Exclusivez.<br>Your Story Told.</h1>
+      <p class="hero-desc anim-item">Music videos. Instagram reels. Brand films. If you've got a vision, I shoot it — cinematic quality every time.</p>
+      <div class="anim-item">
+        <a href="#contact" class="btn-primary">Book a Session</a>
+        <a href="#work" class="btn-ghost">View Work</a>
+      </div>
+    </div>
+    <div class="hero-scroll">scroll ↓</div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <p class="section-label">What I Do</p>
+      <h2>Services</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <span class="service-icon">🎤</span>
+          <h3>Live Performances</h3>
+          <p>Concerts, shows, freestyle sessions, and stage coverage — cinematic cuts that capture the energy of the moment.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">📸</span>
+          <h3>Events</h3>
+          <p>Corporate events, parties, concerts, and celebrations. Same-day turnaround available for social content.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">📱</span>
+          <h3>Social Media Content</h3>
+          <p>Short-form reels, TikToks, and YouTube content designed to stop the scroll and grow your audience.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🏢</span>
+          <h3>Commercial & Brand</h3>
+          <p>Product videos, brand stories, and promotional content that convert viewers into customers.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🎓</span>
+          <h3>Real Estate</h3>
+          <p>Property walkthroughs, aerial drone shots, and listing videos that sell homes faster.</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon">🎤</span>
+          <h3>Music Videos</h3>
+          <p>Concept development, filming, and editing for artists who want a visual that matches the sound.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work">
+    <div class="container">
+      <p class="section-label">Portfolio</p>
+      <h2>Recent Work</h2>
+      <div class="work-grid">
+        <div class="work-item">
+          <div class="work-thumb">
+            <video src="work-1.mp4" poster="work-1.jpg" muted loop playsinline preload="none" data-start="1.1"></video>
+            <div class="work-overlay"><span class="play-btn">▶</span></div>
+          </div>
+          <p class="work-label">Sports</p>
+        </div>
+        <div class="work-item">
+          <div class="work-thumb">
+            <video src="work-2.mp4" poster="work-2.jpg" muted loop playsinline preload="none" data-start="0.5"></video>
+            <div class="work-overlay"><span class="play-btn">▶</span></div>
+          </div>
+          <p class="work-label">Highlight Reel</p>
+        </div>
+        <div class="work-item">
+          <div class="work-thumb">
+            <video src="work-3.mp4" poster="work-3.jpg" muted loop playsinline preload="none" data-start="2"></video>
+            <div class="work-overlay"><span class="play-btn">▶</span></div>
+          </div>
+          <p class="work-label">Short Film</p>
+        </div>
+        <div class="work-item">
+          <div class="work-thumb">
+            <video src="work-4.mp4" poster="work-4.jpg" muted loop playsinline preload="none" data-start="0.5"></video>
+            <div class="work-overlay"><span class="play-btn">▶</span></div>
+          </div>
+          <p class="work-label">Music Video</p>
+        </div>
+      </div>
+      <div class="social-bar">
+        <a href="https://www.instagram.com/main_exclusivez" target="_blank" rel="noopener" class="social-btn">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          Instagram
+        </a>
+        <a href="https://www.tiktok.com/@mainexlusivez" target="_blank" rel="noopener" class="social-btn">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.25 8.25 0 004.83 1.56V6.78a4.85 4.85 0 01-1.06-.09z"/></svg>
+          TikTok
+        </a>
+        <a href="https://www.youtube.com/@mainexclusivez" target="_blank" rel="noopener" class="social-btn">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+          YouTube
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container about-inner">
+      <div class="about-text">
+        <p class="section-label">About</p>
+        <h2>Filmmaker.<br>Storyteller.<br>Central FL.</h2>
+        <p>I'm Dawson, a videographer based in Central Florida with a passion for capturing moments that matter. Whether it's your wedding day, your brand's first commercial, or content for your social media — I bring cinematic quality to every project.</p>
+        <p>Every video I deliver is color graded, fully edited, and ready to share. No templates. No cookie-cutter edits. Just your story, told your way.</p>
+        <a href="#contact" class="btn-primary">Let's Work Together</a>
+      </div>
+      <div class="about-visual">
+        <img src="IMG_9845.jpeg" alt="Dawson — Main Exclusivez" class="about-img" />
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING TEASER -->
+  <section id="pricing">
+    <div class="container">
+      <p class="section-label">Investment</p>
+      <h2>Simple Pricing</h2>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>Starter</h3>
+          <div class="price">$100</div>
+          <ul>
+            <li>2-hour shoot</li>
+            <li>1–2 highlight reels</li>
+            <li>Color graded</li>
+            <li>Digital delivery</li>
+          </ul>
+          <a href="https://square.link/u/J7UAIRBe" target="_blank" rel="noopener" class="btn-primary">Book &amp; Pay $100</a>
+          <p class="pay-note">Secure checkout by Square. You pick your date at checkout and I confirm it by text. If I can't do your date, you get a full refund.</p>
+          <a href="#contact" class="pay-ask">Questions first? Message me</a>
+        </div>
+        <div class="price-card featured">
+          <div class="badge">Most Popular</div>
+          <h3>Standard</h3>
+          <div class="price">$250</div>
+          <ul>
+            <li>Half-day shoot (4 hrs)</li>
+            <li>3–5 reels</li>
+            <li>Drone footage included</li>
+            <li>Digital delivery</li>
+          </ul>
+          <a href="https://square.link/u/nBevHhQc" target="_blank" rel="noopener" class="btn-primary">Book &amp; Pay $250</a>
+          <p class="pay-note">Secure checkout by Square. You pick your date at checkout and I confirm it by text. If I can't do your date, you get a full refund.</p>
+          <a href="#contact" class="pay-ask">Questions first? Message me</a>
+        </div>
+        <div class="price-card">
+          <h3>Premium</h3>
+          <div class="price">Custom</div>
+          <ul>
+            <li>Full-day coverage</li>
+            <li>Multiple cameras</li>
+            <li>Full footage</li>
+            <li>Same-day highlight</li>
+            <li>Priority turnaround</li>
+          </ul>
+          <a href="#contact" class="btn-primary">Get a Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <p class="section-label">Get in Touch</p>
+      <h2>Book a Session</h2>
+      <form name="contact" class="contact-form">
+        <input type="hidden" name="form-name" value="contact" />
+        <div class="form-row">
+          <input type="text"  name="name"  placeholder="Your Name"  required />
+          <input type="email" name="email" placeholder="Your Email" required />
+        </div>
+        <select name="service" required>
+          <option value="" disabled selected>What type of video?</option>
+          <option>Wedding Film</option>
+          <option>Event Coverage</option>
+          <option>Social Media Content</option>
+          <option>Commercial / Brand</option>
+          <option>Real Estate</option>
+          <option>Music Video</option>
+          <option>Other</option>
+        </select>
+        <input type="text" name="date" placeholder="Event Date (if applicable)" />
+        <textarea name="message" placeholder="Tell me about your project..." rows="5" required></textarea>
+        <button type="submit" class="btn-primary">Send Message</button>
+        <p id="form-note" style="margin-top:14px;font-size:14px;opacity:.75">Send opens a text message to <a href="sms:+13213620320" style="color:inherit">(321) 362-0320</a>. On a computer? Call or text that number.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <span class="logo">MAIN EXCLUSIVEZ</span>
+      <p>Central Florida · Available Nationwide</p>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/main_exclusivez" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@mainexlusivez" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.youtube.com/@mainexclusivez" target="_blank" rel="noopener">YouTube</a>
+        <a href="#contact">Email</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Dawson Films. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
